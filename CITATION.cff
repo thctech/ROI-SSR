@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software repository when using its implementation."
+title: "ROI-SSR: Feature-to-Pelvis Research Source"
+type: software
+repository-code: "https://github.com/thctech/ROI-SSR"
+url: "https://github.com/thctech/ROI-SSR"
+license: MIT
+authors:
+  - name: "Pelvis VR Research Group"
